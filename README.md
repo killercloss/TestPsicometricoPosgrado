@@ -38,19 +38,6 @@ El sistema apoya la valoración profesional; no sustituye el juicio del personal
 | Administración | SSH, VPN institucional, transferencia de archivos mediante WinSCP |
 | Control de versiones | Git; los paquetes finales incluyen metadatos `.git` |
 
-Para completar la ficha con datos del servidor:
-
-```bash
-cat /etc/os-release
-php -v
-sudo mariadb -e 'SELECT VERSION();'
-apache2 -v
-uname -r
-uname -m
-php -m
-sudo apache2ctl -M
-```
-
 PHP CLI puede diferir del PHP que ejecuta Apache. Verificar también el SAPI y la configuración web sin publicar una página `phpinfo()` accesible.
 
 ## 4. Funcionalidades
